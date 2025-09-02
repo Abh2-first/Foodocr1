@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: food-ocr-backend
+    env: python
+    buildCommand: ""
+    startCommand: ./start.sh
+    plan: free
